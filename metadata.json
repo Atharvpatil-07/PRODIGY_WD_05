@@ -1,0 +1,6 @@
+{
+  "name": "Pulse - Modern Social Media Platform",
+  "description": "A feature-rich social media application with real-time feeds, post composer, user profiles, interactive likes, comments, search, and notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
